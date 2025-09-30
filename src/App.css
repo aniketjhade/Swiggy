@@ -2,7 +2,6 @@
   display: flex;
   justify-content: space-around;
   align-items: center;
-  border: 1px solid black;
 }
 
 .nav-container > ul {
@@ -16,27 +15,35 @@
 }
 
 .body-container {
-  width: 300px;
+  width: 100%;
+  padding: 10px;
 }
 
 .search-container {
   padding: 10px;
 }
 
-.card-container {
-  width: 200px;
-  height: 300px;
-  padding: 5px;
-  margin: 5px;
-}
-.card-container:hover {
-  border: 1px solid black;
-}
-.cards {
+.cards-container {
   display: flex;
-  margin: 10px;
+  flex-wrap: wrap; /* Allow cards to wrap to next row */
+  justify-content: flex-start; /* Align cards from left */
+  gap: 10px; /* Add spacing between cards */
 }
 
-.img-conatiner {
-  flex-wrap: wrap;
+.single-card {
+  padding: 10px;
+  width: 200px; /* Fixed card width */
+  display: flex;
+  flex-direction: column; /* Stack image + text inside card */
+  align-items: center;
+}
+
+.single-card:hover {
+  border: 1px solid black;
+}
+.img-res {
+  width: 100%;
+}
+.img-container {
+  gap: 5px;
 }

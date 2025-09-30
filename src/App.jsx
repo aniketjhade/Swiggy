@@ -21,12 +21,12 @@ const Header = () => {
 
 const Card = () => {
   return (
-    <div>
+    <div className="single-card">
       <div className="img-container">
         <img
+          className="img-res"
           src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_300,h_300,c_fit/FOOD_CATALOG/IMAGES/CMS/2025/5/8/db84c69c-280c-4f59-a8d5-d49a13c68dcb_363b7525-0825-49cb-908d-442f10aa1e86.JPG"
           alt="res-image"
-          width={200}
         ></img>
       </div>
       <div>
@@ -42,16 +42,11 @@ const Body = () => {
   return (
     <div className="body-container">
       <div className="search-container">Search</div>
-      <div className="card-container">
-        <div className="cards">
-          <Card />
-          <Card />
-          <Card />
-          <Card />
-          <Card />
-          <Card />
-          <Card />
-        </div>
+      <div className="cards-container">
+        <Card />
+        <Card />
+        <Card />
+        <Card />
       </div>
     </div>
   );
